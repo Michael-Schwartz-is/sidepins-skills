@@ -1,0 +1,11 @@
+interface:
+  display_name: "Sidepins Review Agent"
+  short_description: "Work Sidepins comments through MCP"
+  default_prompt: "Use $sidepins-review-agent to handle my open Sidepins comments."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "sidepins"
+      description: "Sidepins MCP server via the sidepins-mcp stdio package"
+      transport: "stdio"
