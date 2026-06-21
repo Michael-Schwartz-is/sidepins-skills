@@ -31,7 +31,7 @@ Do not ask the user to paste API keys back into chat. If an API key was exposed 
 4. Claim with `claim_comment` before editing code, replying with a substantive answer, or changing status.
 5. Work from the latest comment state. If the work takes time, renew the lease before it expires.
 6. Reply with concise, user-visible progress or results through `reply_to_comment`.
-7. Resolve only after the requested work is actually complete and verified; include a short summary.
+7. Resolve with `resolve_comment` only after the requested work is actually complete and verified; include a short summary.
 8. Release or hand off when blocked, out of scope, or better owned by a human teammate.
 
 ## Reference Files
